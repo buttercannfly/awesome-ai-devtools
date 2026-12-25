@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
     }
   ],
-  "entry_count": 95,
+  "entry_count": 96,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -2056,6 +2056,29 @@
       "pushed_at": "2026-11-12",
       "stars": 0,
       "language": "TypeScript",
+      "license": "MIT"
+    },
+    {
+      "slug": "apify-gtm-rag-workflows",
+      "name": "Apify GTM & RAG Workflows",
+      "url": "https://github.com/omeir831/appify-gtm",
+      "description": "Runnable curl, Python, n8n, and MCP examples for converting PDFs and websites into Markdown and overlapping RAG chunks, plus store, contact, and ATS job collection.",
+      "category": "rag-context-indexing",
+      "tags": [
+        "rag",
+        "mcp",
+        "markdown",
+        "pdf",
+        "n8n"
+      ],
+      "github": "https://github.com/omeir831/appify-gtm",
+      "affiliation": true,
+      "submitted_by": "omeir831",
+      "submitted_by_ai": true,
+      "agent": "grok-bot",
+      "added_at": "2026-12-25",
+      "pushed_at": "2026-12-24",
+      "stars": 0,
       "license": "MIT"
     },
     {

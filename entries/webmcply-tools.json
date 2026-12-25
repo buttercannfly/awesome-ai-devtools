@@ -1,0 +1,16 @@
+{
+  "name": "WebMCPly Free WebMCP Tools",
+  "url": "https://webmcply.com/tools",
+  "description": "Suite of 15 free browser tools for WebMCP schema validation, HTML form conversion, compatibility checks, security review, schema diff, and starter code generation.",
+  "category": "other",
+  "tags": [
+    "webmcp",
+    "devtools",
+    "validation",
+    "security"
+  ],
+  "affiliation": true,
+  "submitted_by": "raghav453",
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}

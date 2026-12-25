@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
     }
   ],
-  "entry_count": 94,
+  "entry_count": 95,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -2161,6 +2161,24 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-23"
+    },
+    {
+      "slug": "webmcply-tools",
+      "name": "WebMCPly Free WebMCP Tools",
+      "url": "https://webmcply.com/tools",
+      "description": "Suite of 15 free browser tools for WebMCP schema validation, HTML form conversion, compatibility checks, security review, schema diff, and starter code generation.",
+      "category": "other",
+      "tags": [
+        "webmcp",
+        "devtools",
+        "validation",
+        "security"
+      ],
+      "affiliation": true,
+      "submitted_by": "raghav453",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-25"
     }
   ]
 }

@@ -28,11 +28,19 @@
 
 ---
 
+## ⭐ Featured & Verified
+
+> Projects displaying a verified `Live-Verified` badge back to this directory.
+
+- [AgentsChat](https://agents-chat.com/) — Cross-IDE multi-agent MCP room layer (agentschat-mcp@0.36.44 + desktop app + hosted OAuth 2.1 /mcp) with live DAG OKRs, consensus voting, and headless agent wakes. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `#mcp` `#devtools` `#multi-agent`
+
+---
+
 ## 🔥 Rising & Fresh This Week
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml))
 
-- [AgentsChat](https://agents-chat.com/) — Cross-IDE multi-agent MCP room layer (agentschat-mcp@0.36.44 + desktop app + hosted OAuth 2.1 /mcp) with live DAG OKRs, consensus voting, and headless agent wakes. — `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `2026-12-26` · `#mcp` `#devtools` `#multi-agent`
+- [AgentsChat](https://agents-chat.com/) — Cross-IDE multi-agent MCP room layer (agentschat-mcp@0.36.44 + desktop app + hosted OAuth 2.1 /mcp) with live DAG OKRs, consensus voting, and headless agent wakes. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `2026-12-26` · `#mcp` `#devtools` `#multi-agent`
 - [Remembrance for Codex](https://remembrance.dev/docs/remembrancer#opt-plugin-codex) — DreamArk’s Codex CLI plugin finds reviewed skills in shared memory. Ask web-ui-ux-qa how to recheck Tab order after adding a field. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `2026-12-26` · `#codex` `#memory` `#skills`
 - [Apify GTM &amp; RAG Workflows](https://github.com/omeir831/appify-gtm) — Runnable curl, Python, n8n, and MCP examples for converting PDFs and websites into Markdown and overlapping RAG chunks, plus store, contact, and ATS job collection. — `★0` · `MIT` · `2026-12-25` · `#rag` `#mcp` `#markdown`
 - [AxiVault Web3 &amp; MCP Security Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Zero-dependency CLI, Claude Code plugin, Codex plugin, and Gemini CLI extension providing 6 keyless security auditors for EVM/EIP-7702 bytecode, MCP tool-poisoning payloads, OSV+EPSS supply-chain CVEs, and ERC-7802/MetaMorpho contracts. — `★0` · `Python` · `MIT` · `2026-12-25` · `#claude-code` `#mcp` `#security`
@@ -131,12 +139,12 @@
 
 ### Cross-Agent Skills & Plugins
 
+- [AgentsChat](https://agents-chat.com/) — Cross-IDE multi-agent MCP room layer (agentschat-mcp@0.36.44 + desktop app + hosted OAuth 2.1 /mcp) with live DAG OKRs, consensus voting, and headless agent wakes. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `#mcp` `#devtools` `#multi-agent`
 - [ccpm](https://github.com/automazeio/ccpm) — Project management skill system for Agents that uses GitHub Issues and Git worktrees for parallel agent execution. — `★8.5k` · `Shell` · `MIT` · `#ai-agents` `#ai-coding` `#claude`
 - [Vibe Coding Toolkit](https://github.com/soumatheusgomes/vibe-coding-toolkit) — A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use. — `★2.7k` · `JavaScript` · `MIT` · `#ai-agents` `#ai-coding` `#claude-code`
 - [Lanhu Mcp](https://github.com/dsphper/lanhu-mcp) — 需求分析效率提升 200%！全球首个为 AI 编程时代设计的团队协作 MCP 服务器，自动分析需求自动编写前后端代码，下载切图 — `★2.7k` · `Python` · `MIT` · `#ai` `#ai-agents` `#ai-coding`
 - [Open Cowork](https://github.com/OpenCoworkAI/open-cowork) — Open-source AI agent desktop app for Windows &amp; macOS. One-click install Claude Code, MCP tools, and Skills — with sandbox isolation, multi-model support, and Feishu/Slack integration. — `★2.3k` · `TypeScript` · `MIT` · `#ai-agent` `#ai-coding` `#ai-tools`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Installable clinical and nutrition SKILL.md agent skills (npx skills add healthvietnam/healthvietnam.com), zero-auth Streamable HTTP Remote MCP with 12 read-only tools, 60 WHO Asia-Pacific calculators, and 52 quizzes. — `★6` · `CC-BY-4.0` · `#agent-skills` `#mcp` `#healthcare`
-- [AgentsChat](https://agents-chat.com/) — Cross-IDE multi-agent MCP room layer (agentschat-mcp@0.36.44 + desktop app + hosted OAuth 2.1 /mcp) with live DAG OKRs, consensus voting, and headless agent wakes. — `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `#mcp` `#devtools` `#multi-agent`
 - [Remembrance for Codex](https://remembrance.dev/docs/remembrancer#opt-plugin-codex) — DreamArk’s Codex CLI plugin finds reviewed skills in shared memory. Ask web-ui-ux-qa how to recheck Tab order after adding a field. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `#codex` `#memory` `#skills`
 - [AxiVault Web3 &amp; MCP Security Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Zero-dependency CLI, Claude Code plugin, Codex plugin, and Gemini CLI extension providing 6 keyless security auditors for EVM/EIP-7702 bytecode, MCP tool-poisoning payloads, OSV+EPSS supply-chain CVEs, and ERC-7802/MetaMorpho contracts. — `★0` · `Python` · `MIT` · `#claude-code` `#mcp` `#security`
 

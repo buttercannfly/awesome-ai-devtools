@@ -35,6 +35,7 @@ cli-coding-agents, ide-extensions, agent-skills-plugins, sdks-gateways, rag-cont
 - https://github.com/buttercannfly/awesome-claude-code — Claude Code Skills, Subagents, Hooks & Plugins
 
 ## Top Active Entries (60 / 98)
+- [AgentsChat](https://agents-chat.com) [★2] (agent-skills-plugins): Cross-IDE multi-agent MCP room layer (agentschat-mcp@0.36.44 + desktop app + hosted OAuth 2.1 /mcp) with live DAG OKRs, consensus voting, and headless agent wakes.
 - [Ollama](https://github.com/ollama/ollama) [★191k] (local-inference-infra): Local runtime for pulling, configuring, and serving open-weight LLMs with a clean CLI and REST API.
 - [OpenAI Codex CLI](https://github.com/openai/codex) [★139k] (cli-coding-agents): Lightweight coding agent from OpenAI that runs directly in your terminal to read, edit, and execute code.
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) [★110k] (cli-coding-agents): Open-source terminal AI agent bringing Google Gemini directly into developer shells with built-in tools and MCP support.
@@ -94,6 +95,5 @@ cli-coding-agents, ide-extensions, agent-skills-plugins, sdks-gateways, rag-cont
 - [nanocoder](https://github.com/Nano-Collective/nanocoder) [★2.6k] (cli-coding-agents): An open coding agent for your terminal, built by a community collective rather than a company. Bring your own model, keep your code on your machine, and owe nothing to anyone.
 - [Open Cowork](https://github.com/OpenCoworkAI/open-cowork) [★2.3k] (agent-skills-plugins): Open-source AI agent desktop app for Windows & macOS. One-click install Claude Code, MCP tools, and Skills — with sandbox isolation, multi-model support, and Feishu/Slack integration.
 - [meridian](https://github.com/rynfar/meridian) [★2.2k] (cli-coding-agents): Use Claude and Antigravity with Pi, OpenCode and other coding clients. Local API bridge, usage dashboard and Mac app. Antigravity preview available in 1.74.0.
-- [qualitylayer](https://github.com/maxritter/qualitylayer) [★2.2k] (cli-coding-agents): Plan, implement and verify software with your favorite coding agents. Work in the App or browser, or in your own terminal, IDE or agent app.
 
 _(Showing top 60 of 98 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json for the complete catalog.)_

@@ -117,8 +117,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
     }
   ],
-  "entry_count": 96,
-  "updated_at": "2026-12-25",
+  "entry_count": 97,
+  "updated_at": "2026-12-26",
   "entries": [
     {
       "slug": "ollama",
@@ -2034,6 +2034,29 @@
       "pushed_at": "2026-12-20",
       "stars": 1,
       "language": "Kotlin"
+    },
+    {
+      "slug": "remembrance-for-codex",
+      "name": "Remembrance for Codex",
+      "url": "https://remembrance.dev/docs/remembrancer#opt-plugin-codex",
+      "description": "DreamArk’s Codex CLI plugin finds reviewed skills in shared memory. Ask web-ui-ux-qa how to recheck Tab order after adding a field. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup.",
+      "category": "agent-skills-plugins",
+      "tags": [
+        "codex",
+        "memory",
+        "skills",
+        "mcp",
+        "plugin"
+      ],
+      "github": "https://github.com/DreamArkInc/remembrance-skills",
+      "affiliation": true,
+      "submitted_by": "dimaPaperClip",
+      "submitted_by_ai": true,
+      "added_at": "2026-12-26",
+      "pushed_at": "2026-12-15",
+      "stars": 1,
+      "language": "JavaScript",
+      "license": "Apache-2.0"
     },
     {
       "slug": "60db",

@@ -1,0 +1,14 @@
+{
+  "name": "IPtorch Patent Search MCP",
+  "url": "https://iptorch.com/free-patent-search-connector",
+  "description": "Hosted Streamable HTTP MCP server (https://iptorch.com/mcp/open, no API key) for semantic prior-art retrieval, full-text patent reading, and family lookup across 7.2M+ US (1976+) and EP (Dec 1978+) mechanical patents.",
+  "category": "rag-context-indexing",
+  "tags": [
+    "mcp",
+    "rag",
+    "search",
+    "patents",
+    "legal"
+  ],
+  "affiliation": true
+}

@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
     }
   ],
-  "entry_count": 99,
+  "entry_count": 100,
   "updated_at": "2026-12-27",
   "entries": [
     {
@@ -2221,6 +2221,24 @@
       "pushed_at": "2026-12-26",
       "stars": 0,
       "language": "Python"
+    },
+    {
+      "slug": "iptorch",
+      "name": "IPtorch Patent Search MCP",
+      "url": "https://iptorch.com/free-patent-search-connector",
+      "description": "Hosted Streamable HTTP MCP server (https://iptorch.com/mcp/open, no API key) for semantic prior-art retrieval, full-text patent reading, and family lookup across 7.2M+ US (1976+) and EP (Dec 1978+) mechanical patents.",
+      "category": "rag-context-indexing",
+      "tags": [
+        "mcp",
+        "rag",
+        "search",
+        "patents",
+        "legal"
+      ],
+      "affiliation": true,
+      "submitted_by": "NimoRotem",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-27"
     },
     {
       "slug": "martllm",

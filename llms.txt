@@ -36,6 +36,7 @@ cli-coding-agents, ide-extensions, agent-skills-plugins, sdks-gateways, rag-cont
 
 ## Top Active Entries (60 / 99)
 - [AgentsChat](https://agents-chat.com) [★2] (agent-skills-plugins): Cross-IDE multi-agent MCP room layer (agentschat-mcp@0.36.44 + desktop app + hosted OAuth 2.1 /mcp) with live DAG OKRs, consensus voting, and headless agent wakes.
+- [Apify GTM & RAG Workflows](https://github.com/omeir831/appify-gtm) [★0] (rag-context-indexing): Runnable curl, Python, n8n, and MCP examples for converting PDFs and websites into Markdown and overlapping RAG chunks, plus store, contact, and ATS job collection.
 - [Ollama](https://github.com/ollama/ollama) [★191k] (local-inference-infra): Local runtime for pulling, configuring, and serving open-weight LLMs with a clean CLI and REST API.
 - [OpenAI Codex CLI](https://github.com/openai/codex) [★139k] (cli-coding-agents): Lightweight coding agent from OpenAI that runs directly in your terminal to read, edit, and execute code.
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) [★110k] (cli-coding-agents): Open-source terminal AI agent bringing Google Gemini directly into developer shells with built-in tools and MCP support.
@@ -94,6 +95,5 @@ cli-coding-agents, ide-extensions, agent-skills-plugins, sdks-gateways, rag-cont
 - [Lanhu Mcp](https://github.com/dsphper/lanhu-mcp) [★2.7k] (agent-skills-plugins): 需求分析效率提升 200%！全球首个为 AI 编程时代设计的团队协作 MCP 服务器，自动分析需求自动编写前后端代码，下载切图
 - [nanocoder](https://github.com/Nano-Collective/nanocoder) [★2.6k] (cli-coding-agents): An open coding agent for your terminal, built by a community collective rather than a company. Bring your own model, keep your code on your machine, and owe nothing to anyone.
 - [Open Cowork](https://github.com/OpenCoworkAI/open-cowork) [★2.3k] (agent-skills-plugins): Open-source AI agent desktop app for Windows & macOS. One-click install Claude Code, MCP tools, and Skills — with sandbox isolation, multi-model support, and Feishu/Slack integration.
-- [meridian](https://github.com/rynfar/meridian) [★2.2k] (cli-coding-agents): Use Claude and Antigravity with Pi, OpenCode and other coding clients. Local API bridge, usage dashboard and Mac app. Antigravity preview available in 1.74.0.
 
 _(Showing top 60 of 99 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json for the complete catalog.)_

@@ -33,6 +33,7 @@
 > Projects displaying a verified `Live-Verified` badge back to this directory.
 
 - [AgentsChat](https://agents-chat.com/) — Cross-IDE multi-agent MCP room layer (agentschat-mcp@0.36.44 + desktop app + hosted OAuth 2.1 /mcp) with live DAG OKRs, consensus voting, and headless agent wakes. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `#mcp` `#devtools` `#multi-agent`
+- [Apify GTM &amp; RAG Workflows](https://github.com/omeir831/appify-gtm) — Runnable curl, Python, n8n, and MCP examples for converting PDFs and websites into Markdown and overlapping RAG chunks, plus store, contact, and ATS job collection. — ✨ `Verified` · `★0` · `MIT` · `#rag` `#mcp` `#markdown`
 
 ---
 
@@ -43,7 +44,7 @@
 - [AgentsChat](https://agents-chat.com/) — Cross-IDE multi-agent MCP room layer (agentschat-mcp@0.36.44 + desktop app + hosted OAuth 2.1 /mcp) with live DAG OKRs, consensus voting, and headless agent wakes. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `2026-12-26` · `#mcp` `#devtools` `#multi-agent`
 - [Remembrance for Codex](https://remembrance.dev/docs/remembrancer#opt-plugin-codex) — DreamArk’s Codex CLI plugin finds reviewed skills in shared memory. Ask web-ui-ux-qa how to recheck Tab order after adding a field. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `2026-12-26` · `#codex` `#memory` `#skills`
 - [NeuLume OCR MCP](https://github.com/neulume/neulume-ocr-mcp) — Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). — `★0` · `Python` · `2026-12-26` · `#ocr` `#mcp` `#agent-skills`
-- [Apify GTM &amp; RAG Workflows](https://github.com/omeir831/appify-gtm) — Runnable curl, Python, n8n, and MCP examples for converting PDFs and websites into Markdown and overlapping RAG chunks, plus store, contact, and ATS job collection. — `★0` · `MIT` · `2026-12-25` · `#rag` `#mcp` `#markdown`
+- [Apify GTM &amp; RAG Workflows](https://github.com/omeir831/appify-gtm) — Runnable curl, Python, n8n, and MCP examples for converting PDFs and websites into Markdown and overlapping RAG chunks, plus store, contact, and ATS job collection. — ✨ `Verified` · `★0` · `MIT` · `2026-12-25` · `#rag` `#mcp` `#markdown`
 - [AxiVault Web3 &amp; MCP Security Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Zero-dependency CLI, Claude Code plugin, Codex plugin, and Gemini CLI extension providing 6 keyless security auditors for EVM/EIP-7702 bytecode, MCP tool-poisoning payloads, OSV+EPSS supply-chain CVEs, and ERC-7802/MetaMorpho contracts. — `★0` · `Python` · `MIT` · `2026-12-25` · `#claude-code` `#mcp` `#security`
 - [WebMCPly Free WebMCP Tools](https://webmcply.com/tools) — Suite of 15 free browser tools for WebMCP schema validation, HTML form conversion, compatibility checks, security review, schema diff, and starter code generation. — `2026-12-25` · `#webmcp` `#devtools` `#validation`
 
@@ -160,7 +161,7 @@
 
 ### RAG, Code Indexing & Context Tools
 
-- [Apify GTM &amp; RAG Workflows](https://github.com/omeir831/appify-gtm) — Runnable curl, Python, n8n, and MCP examples for converting PDFs and websites into Markdown and overlapping RAG chunks, plus store, contact, and ATS job collection. — `★0` · `MIT` · `#rag` `#mcp` `#markdown`
+- [Apify GTM &amp; RAG Workflows](https://github.com/omeir831/appify-gtm) — Runnable curl, Python, n8n, and MCP examples for converting PDFs and websites into Markdown and overlapping RAG chunks, plus store, contact, and ATS job collection. — ✨ `Verified` · `★0` · `MIT` · `#rag` `#mcp` `#markdown`
 - [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) — Cloud memory layer shared across AI Agents such as Claude Code, Codex and Cursor, through a stdio MCP server, CLI and host adapters, so context saved in one Agent can be recalled in another. — `★0` · `TypeScript` · `Apache-2.0` · `#memory` `#mcp` `#coding-agents`
 
 ### Evals, Testing & Observability
@@ -253,4 +254,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **99** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **99** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_

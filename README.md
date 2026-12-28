@@ -32,6 +32,7 @@
 
 > Projects displaying a verified `Live-Verified` badge back to this directory.
 
+- [Kylrix](https://kylrix.tech/) — Open-source local-first workspace and MCP server for persistent agent memory, shared context, and a client-side encrypted secrets vault. — ✨ `Verified` · `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `#agents` `#memory` `#secrets`
 - [AgentsChat](https://agents-chat.com/) — Cross-IDE multi-agent MCP room layer (agentschat-mcp@0.36.44 + desktop app + hosted OAuth 2.1 /mcp) with live DAG OKRs, consensus voting, and headless agent wakes. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `#mcp` `#devtools` `#multi-agent`
 - [Apify GTM &amp; RAG Workflows](https://github.com/omeir831/appify-gtm) — Runnable curl, Python, n8n, and MCP examples for converting PDFs and websites into Markdown and overlapping RAG chunks, plus store, contact, and ATS job collection. — ✨ `Verified` · `★0` · `MIT` · `#rag` `#mcp` `#markdown`
 
@@ -49,7 +50,7 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml))
 
-- [Kylrix](https://kylrix.tech/) — Open-source local-first workspace and MCP server for persistent agent memory, shared context, and a client-side encrypted secrets vault. — `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `2026-12-28` · `#agents` `#memory` `#secrets`
+- [Kylrix](https://kylrix.tech/) — Open-source local-first workspace and MCP server for persistent agent memory, shared context, and a client-side encrypted secrets vault. — ✨ `Verified` · `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `2026-12-28` · `#agents` `#memory` `#secrets`
 - [Keenable CLI](https://github.com/keenableai/keenable-cli) — Command-line client for Keenable web search: search the web, fetch pages as markdown, manage API keys and configure the Keenable MCP server in coding agents. — `★14` · `Rust` · `MIT` · `2026-12-28` · `#cli` `#web-search` `#mcp`
 - [FieldGrid MCP &amp; Agent Skills](https://fieldgrid-mcp.pages.dev/) — Key-free remote MCP server and 3 cross-agent skills providing 18 live public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky). — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/fieldgridapi/fieldgrid-mcp) · `2026-12-28` · `#mcp` `#agent-skills` `#claude-code`
 - [Sofia MCP](https://github.com/badjilounes/sofia-mcp) — Hosted Streamable HTTP MCP integration for drafting and scheduling social updates from an assistant, with OAuth and a preview-only workflow for release announcements. — `★0` · `MIT` · `2026-12-28` · `#mcp` `#oauth` `#release-notes`
@@ -180,10 +181,10 @@ _No active entries yet. [Submit one via AGENTS.md](./AGENTS.md) with `"category"
 
 ### Local Inference & AI Infrastructure
 
+- [Kylrix](https://kylrix.tech/) — Open-source local-first workspace and MCP server for persistent agent memory, shared context, and a client-side encrypted secrets vault. — ✨ `Verified` · `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `#agents` `#memory` `#secrets`
 - [Ollama](https://github.com/ollama/ollama) — Local runtime for pulling, configuring, and serving open-weight LLMs with a clean CLI and REST API. — `★191k` · `Go` · `MIT` · `#local-llm` `#inference` `#cli`
 - [superplane](https://github.com/superplanehq/superplane) — Open Source workflow engine for building your own software factory. — `★10.7k` · `+136 ★/7d` · `Go` · `#agent-orchestration` `#agentic-workflows` `#ai-agents`
 - [My Git](https://github.com/xirong/my-git) — Git as the control plane for AI-native software engineering \| AI Native 软件工程的 Git 变更控制手册 — `★7.4k` · `+1 ★/7d` · `HTML` · `MIT` · `#ai-coding` `#ai-native-development` `#git`
-- [Kylrix](https://kylrix.tech/) — Open-source local-first workspace and MCP server for persistent agent memory, shared context, and a client-side encrypted secrets vault. — `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `#agents` `#memory` `#secrets`
 
 ### Other AI DevTools
 

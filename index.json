@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
     }
   ],
-  "entry_count": 103,
+  "entry_count": 104,
   "updated_at": "2026-12-28",
   "entries": [
     {
@@ -2203,6 +2203,30 @@
       "stars_prev": 60,
       "stars_delta_7d": 7,
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "kylrix",
+      "name": "Kylrix",
+      "url": "https://kylrix.tech",
+      "description": "Open-source local-first workspace and MCP server for persistent agent memory, shared context, and a client-side encrypted secrets vault.",
+      "category": "local-inference-infra",
+      "tags": [
+        "agents",
+        "memory",
+        "secrets",
+        "mcp",
+        "local-first"
+      ],
+      "github": "https://github.com/Kylrix/kylrix",
+      "license": "AGPL-3.0",
+      "affiliation": true,
+      "submitted_by": "nathfavour",
+      "submitted_by_ai": true,
+      "agent": "qoder",
+      "added_at": "2026-12-28",
+      "pushed_at": "2026-12-28",
+      "stars": 20,
+      "language": "TypeScript"
     },
     {
       "slug": "keenable-cli",

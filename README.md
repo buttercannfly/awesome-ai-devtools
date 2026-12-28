@@ -1,6 +1,6 @@
 # 🛠️ Awesome AI DevTools
 
-[![Entries](https://img.shields.io/badge/verified_entries-103-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-104-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-devtools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-devtools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-devtools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`103` active · `99` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`104` active · `100` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -49,18 +49,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml))
 
+- [Kylrix](https://kylrix.tech/) — Open-source local-first workspace and MCP server for persistent agent memory, shared context, and a client-side encrypted secrets vault. — `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `2026-12-28` · `#agents` `#memory` `#secrets`
 - [Keenable CLI](https://github.com/keenableai/keenable-cli) — Command-line client for Keenable web search: search the web, fetch pages as markdown, manage API keys and configure the Keenable MCP server in coding agents. — `★14` · `Rust` · `MIT` · `2026-12-28` · `#cli` `#web-search` `#mcp`
 - [FieldGrid MCP &amp; Agent Skills](https://fieldgrid-mcp.pages.dev/) — Key-free remote MCP server and 3 cross-agent skills providing 18 live public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky). — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/fieldgridapi/fieldgrid-mcp) · `2026-12-28` · `#mcp` `#agent-skills` `#claude-code`
 - [Sofia MCP](https://github.com/badjilounes/sofia-mcp) — Hosted Streamable HTTP MCP integration for drafting and scheduling social updates from an assistant, with OAuth and a preview-only workflow for release announcements. — `★0` · `MIT` · `2026-12-28` · `#mcp` `#oauth` `#release-notes`
 - [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) — Hosted Streamable HTTP MCP server (https://iptorch.com/mcp/open, no API key) for semantic prior-art retrieval, full-text patent reading, and family lookup across 6.2M+ US (1976+) and EP (Dec 1978+) mechanical patents. — `2026-12-27` · `#mcp` `#rag` `#search`
 - [AgentsChat](https://agents-chat.com/) — Cross-IDE multi-agent MCP room layer (agentschat-mcp@0.36.44 + desktop app + hosted OAuth 2.1 /mcp) with live DAG OKRs, consensus voting, and headless agent wakes. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `2026-12-26` · `#mcp` `#devtools` `#multi-agent`
-- [Remembrance for Codex](https://remembrance.dev/docs/remembrancer#opt-plugin-codex) — DreamArk’s Codex CLI plugin finds reviewed skills in shared memory. Ask web-ui-ux-qa how to recheck Tab order after adding a field. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `2026-12-26` · `#codex` `#memory` `#skills`
 
 ---
 
 ## 🧭 Jump to Category
 
-[CLI & Terminal Coding Agents (66)](#cli-terminal-coding-agents) · [AI IDEs & Editor Extensions (6)](#ai-ides-editor-extensions) · [Cross-Agent Skills & Plugins (10)](#cross-agent-skills-plugins) · [LLM SDKs, Routers & Gateways (6)](#llm-sdks-routers-gateways) · [RAG, Code Indexing & Context Tools (3)](#rag-code-indexing-context-tools) · [Evals, Testing & Observability (0)](#evals-testing-observability) · [Local Inference & AI Infrastructure (3)](#local-inference-ai-infrastructure) · [Other AI DevTools (9)](#other-ai-devtools)
+[CLI & Terminal Coding Agents (66)](#cli-terminal-coding-agents) · [AI IDEs & Editor Extensions (6)](#ai-ides-editor-extensions) · [Cross-Agent Skills & Plugins (10)](#cross-agent-skills-plugins) · [LLM SDKs, Routers & Gateways (6)](#llm-sdks-routers-gateways) · [RAG, Code Indexing & Context Tools (3)](#rag-code-indexing-context-tools) · [Evals, Testing & Observability (0)](#evals-testing-observability) · [Local Inference & AI Infrastructure (4)](#local-inference-ai-infrastructure) · [Other AI DevTools (9)](#other-ai-devtools)
 
 ---
 
@@ -183,6 +183,7 @@ _No active entries yet. [Submit one via AGENTS.md](./AGENTS.md) with `"category"
 - [Ollama](https://github.com/ollama/ollama) — Local runtime for pulling, configuring, and serving open-weight LLMs with a clean CLI and REST API. — `★191k` · `Go` · `MIT` · `#local-llm` `#inference` `#cli`
 - [superplane](https://github.com/superplanehq/superplane) — Open Source workflow engine for building your own software factory. — `★10.7k` · `+136 ★/7d` · `Go` · `#agent-orchestration` `#agentic-workflows` `#ai-agents`
 - [My Git](https://github.com/xirong/my-git) — Git as the control plane for AI-native software engineering \| AI Native 软件工程的 Git 变更控制手册 — `★7.4k` · `+1 ★/7d` · `HTML` · `MIT` · `#ai-coding` `#ai-native-development` `#git`
+- [Kylrix](https://kylrix.tech/) — Open-source local-first workspace and MCP server for persistent agent memory, shared context, and a client-side encrypted secrets vault. — `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `#agents` `#memory` `#secrets`
 
 ### Other AI DevTools
 
@@ -266,4 +267,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **103** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **104** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_

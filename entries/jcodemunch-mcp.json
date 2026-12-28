@@ -10,11 +10,14 @@
     "claude-code"
   ],
   "github": "https://github.com/jgravelle/jcodemunch-mcp",
-  "stars": 2916,
+  "stars": 2931,
   "language": "Python",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 2916,
+  "stars_delta_7d": 15,
+  "checked_at": "2026-12-28"
 }

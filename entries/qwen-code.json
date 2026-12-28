@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/QwenLM/qwen-code",
   "license": "Apache-2.0",
-  "stars": 31472,
+  "stars": 31632,
   "language": "TypeScript",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 31472,
+  "stars_delta_7d": 160,
+  "checked_at": "2026-12-28"
 }

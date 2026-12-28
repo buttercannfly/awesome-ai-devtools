@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/allswebtech/hoprig",
   "license": "Apache-2.0",
-  "stars": 1184,
+  "stars": 1290,
   "language": "JavaScript",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-24",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 1184,
+  "stars_delta_7d": 106,
+  "checked_at": "2026-12-28"
 }

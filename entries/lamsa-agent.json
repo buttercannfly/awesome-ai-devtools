@@ -15,7 +15,10 @@
   "submitted_by_ai": true,
   "agent": "gemini",
   "added_at": "2026-12-21",
-  "pushed_at": "2026-12-20",
-  "stars": 1,
-  "language": "Kotlin"
+  "pushed_at": "2026-12-26",
+  "stars": 2,
+  "language": "Kotlin",
+  "stars_prev": 1,
+  "stars_delta_7d": 1,
+  "checked_at": "2026-12-28"
 }

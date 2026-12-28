@@ -10,11 +10,14 @@
     "ai-workflow"
   ],
   "github": "https://github.com/rohitg00/pro-workflow",
-  "stars": 2995,
+  "stars": 2994,
   "language": "JavaScript",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-27",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 2995,
+  "stars_delta_7d": 0,
+  "checked_at": "2026-12-28"
 }

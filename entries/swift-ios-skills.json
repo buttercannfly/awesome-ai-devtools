@@ -10,11 +10,14 @@
     "apple"
   ],
   "github": "https://github.com/dpearson2699/swift-ios-skills",
-  "stars": 1369,
+  "stars": 1389,
   "language": "Python",
   "pushed_at": "2026-12-14",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 1369,
+  "stars_delta_7d": 20,
+  "checked_at": "2026-12-28"
 }

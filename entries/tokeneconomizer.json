@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/microsoft/TokenEconomizer",
   "license": "MIT",
-  "stars": 9560,
+  "stars": 9759,
   "language": "Python",
   "pushed_at": "2026-12-18",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 9560,
+  "stars_delta_7d": 199,
+  "checked_at": "2026-12-28"
 }

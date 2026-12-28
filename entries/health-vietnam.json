@@ -18,5 +18,8 @@
   "agent": "antigravity",
   "added_at": "2026-12-21",
   "pushed_at": "2026-12-21",
-  "stars": 6
+  "stars": 7,
+  "stars_prev": 6,
+  "stars_delta_7d": 1,
+  "checked_at": "2026-12-28"
 }

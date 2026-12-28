@@ -11,10 +11,13 @@
   ],
   "github": "https://github.com/stormzhang/ai-coding-guide",
   "license": "MIT",
-  "stars": 2139,
+  "stars": 2158,
   "pushed_at": "2026-09-02",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 2139,
+  "stars_delta_7d": 19,
+  "checked_at": "2026-12-28"
 }

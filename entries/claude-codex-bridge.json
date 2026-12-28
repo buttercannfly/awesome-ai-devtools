@@ -10,11 +10,14 @@
     "claude-code"
   ],
   "github": "https://github.com/SeemSeam/claude_codex_bridge",
-  "stars": 3653,
+  "stars": 3660,
   "language": "Python",
-  "pushed_at": "2026-12-06",
+  "pushed_at": "2026-12-25",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 3653,
+  "stars_delta_7d": 7,
+  "checked_at": "2026-12-28"
 }

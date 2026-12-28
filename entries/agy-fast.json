@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/INK-Q/agy-fast",
   "license": "MIT",
-  "stars": 6094,
+  "stars": 6439,
   "language": "TypeScript",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-26",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 6094,
+  "stars_delta_7d": 345,
+  "checked_at": "2026-12-28"
 }

@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/ilysenko/codex-desktop-linux",
   "license": "MIT",
-  "stars": 3976,
-  "language": "JavaScript",
-  "pushed_at": "2026-12-19",
+  "stars": 3985,
+  "language": "Rust",
+  "pushed_at": "2026-12-26",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 3976,
+  "stars_delta_7d": 9,
+  "checked_at": "2026-12-28"
 }

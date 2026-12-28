@@ -10,11 +10,14 @@
     "ai-coding"
   ],
   "github": "https://github.com/fuxicodex/Fuxi",
-  "stars": 3036,
+  "stars": 3035,
   "language": "Python",
   "pushed_at": "2026-11-24",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 3036,
+  "stars_delta_7d": 0,
+  "checked_at": "2026-12-28"
 }

@@ -10,11 +10,14 @@
     "ai-coding"
   ],
   "github": "https://github.com/Tencent/LoopForge",
-  "stars": 6997,
+  "stars": 7220,
   "language": "Go",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 6997,
+  "stars_delta_7d": 223,
+  "checked_at": "2026-12-28"
 }

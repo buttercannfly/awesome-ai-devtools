@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/Kilo-Org/kilocode",
   "license": "MIT",
-  "stars": 28370,
+  "stars": 28425,
   "language": "TypeScript",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 28370,
+  "stars_delta_7d": 55,
+  "checked_at": "2026-12-28"
 }

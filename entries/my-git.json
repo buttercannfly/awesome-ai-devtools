@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/xirong/my-git",
   "license": "MIT",
-  "stars": 7403,
+  "stars": 7404,
   "language": "HTML",
   "pushed_at": "2026-09-09",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 7403,
+  "stars_delta_7d": 1,
+  "checked_at": "2026-12-28"
 }

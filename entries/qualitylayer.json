@@ -10,11 +10,14 @@
     "claude-code"
   ],
   "github": "https://github.com/maxritter/qualitylayer",
-  "stars": 2186,
+  "stars": 2195,
   "language": "TypeScript",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 2186,
+  "stars_delta_7d": 9,
+  "checked_at": "2026-12-28"
 }

@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/rynfar/meridian",
   "license": "MIT",
-  "stars": 2240,
+  "stars": 2242,
   "language": "TypeScript",
-  "pushed_at": "2026-12-09",
+  "pushed_at": "2026-12-24",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 2240,
+  "stars_delta_7d": 2,
+  "checked_at": "2026-12-28"
 }

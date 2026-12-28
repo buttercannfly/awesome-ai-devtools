@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/codewhale-hq/Codewhale",
   "license": "MIT",
-  "stars": 41299,
+  "stars": 41314,
   "language": "Rust",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 41299,
+  "stars_delta_7d": 15,
+  "checked_at": "2026-12-28"
 }

@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/Gentleman-Programming/gentle-ai",
   "license": "MIT",
-  "stars": 10069,
+  "stars": 10130,
   "language": "Go",
-  "pushed_at": "2026-12-20",
+  "pushed_at": "2026-12-27",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 10069,
+  "stars_delta_7d": 61,
+  "checked_at": "2026-12-28"
 }

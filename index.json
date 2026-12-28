@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
     }
   ],
-  "entry_count": 101,
+  "entry_count": 102,
   "updated_at": "2026-12-28",
   "entries": [
     {
@@ -1989,6 +1989,28 @@
       "pushed_at": "2026-12-19",
       "stars": 60,
       "language": "Go"
+    },
+    {
+      "slug": "keenable-cli",
+      "name": "Keenable CLI",
+      "url": "https://github.com/keenableai/keenable-cli",
+      "description": "Command-line client for Keenable web search: search the web, fetch pages as markdown, manage API keys and configure the Keenable MCP server in coding agents.",
+      "category": "other",
+      "tags": [
+        "cli",
+        "web-search",
+        "mcp"
+      ],
+      "github": "https://github.com/keenableai/keenable-cli",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "KGKallasmaa",
+      "submitted_by_ai": true,
+      "agent": "grok-bot",
+      "added_at": "2026-12-28",
+      "pushed_at": "2026-12-28",
+      "stars": 14,
+      "language": "Rust"
     },
     {
       "slug": "health-vietnam",

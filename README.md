@@ -1,6 +1,6 @@
 # 🛠️ Awesome AI DevTools
 
-[![Entries](https://img.shields.io/badge/verified_entries-101-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-102-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-devtools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-devtools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-devtools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`101` active · `97` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`102` active · `98` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -41,18 +41,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml))
 
+- [Keenable CLI](https://github.com/keenableai/keenable-cli) — Command-line client for Keenable web search: search the web, fetch pages as markdown, manage API keys and configure the Keenable MCP server in coding agents. — `★14` · `Rust` · `MIT` · `2026-12-28` · `#cli` `#web-search` `#mcp`
 - [Sofia MCP](https://github.com/badjilounes/sofia-mcp) — Hosted Streamable HTTP MCP integration for drafting and scheduling social updates from an assistant, with OAuth and a preview-only workflow for release announcements. — `★0` · `MIT` · `2026-12-28` · `#mcp` `#oauth` `#release-notes`
 - [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) — Hosted Streamable HTTP MCP server (https://iptorch.com/mcp/open, no API key) for semantic prior-art retrieval, full-text patent reading, and family lookup across 7.2M+ US (1976+) and EP (Dec 1978+) mechanical patents. — `2026-12-27` · `#mcp` `#rag` `#search`
 - [AgentsChat](https://agents-chat.com/) — Cross-IDE multi-agent MCP room layer (agentschat-mcp@0.36.44 + desktop app + hosted OAuth 2.1 /mcp) with live DAG OKRs, consensus voting, and headless agent wakes. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `2026-12-26` · `#mcp` `#devtools` `#multi-agent`
 - [Remembrance for Codex](https://remembrance.dev/docs/remembrancer#opt-plugin-codex) — DreamArk’s Codex CLI plugin finds reviewed skills in shared memory. Ask web-ui-ux-qa how to recheck Tab order after adding a field. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `2026-12-26` · `#codex` `#memory` `#skills`
 - [NeuLume OCR MCP](https://github.com/neulume/neulume-ocr-mcp) — Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). — `★0` · `Python` · `2026-12-26` · `#ocr` `#mcp` `#agent-skills`
-- [Apify GTM &amp; RAG Workflows](https://github.com/omeir831/appify-gtm) — Runnable curl, Python, n8n, and MCP examples for converting PDFs and websites into Markdown and overlapping RAG chunks, plus store, contact, and ATS job collection. — ✨ `Verified` · `★0` · `MIT` · `2026-12-25` · `#rag` `#mcp` `#markdown`
 
 ---
 
 ## 🧭 Jump to Category
 
-[CLI & Terminal Coding Agents (66)](#cli-terminal-coding-agents) · [AI IDEs & Editor Extensions (6)](#ai-ides-editor-extensions) · [Cross-Agent Skills & Plugins (9)](#cross-agent-skills-plugins) · [LLM SDKs, Routers & Gateways (6)](#llm-sdks-routers-gateways) · [RAG, Code Indexing & Context Tools (3)](#rag-code-indexing-context-tools) · [Evals, Testing & Observability (0)](#evals-testing-observability) · [Local Inference & AI Infrastructure (3)](#local-inference-ai-infrastructure) · [Other AI DevTools (8)](#other-ai-devtools)
+[CLI & Terminal Coding Agents (66)](#cli-terminal-coding-agents) · [AI IDEs & Editor Extensions (6)](#ai-ides-editor-extensions) · [Cross-Agent Skills & Plugins (9)](#cross-agent-skills-plugins) · [LLM SDKs, Routers & Gateways (6)](#llm-sdks-routers-gateways) · [RAG, Code Indexing & Context Tools (3)](#rag-code-indexing-context-tools) · [Evals, Testing & Observability (0)](#evals-testing-observability) · [Local Inference & AI Infrastructure (3)](#local-inference-ai-infrastructure) · [Other AI DevTools (9)](#other-ai-devtools)
 
 ---
 
@@ -181,6 +181,7 @@ _No active entries yet. [Submit one via AGENTS.md](./AGENTS.md) with `"category"
 - [ohmygame](https://github.com/WhiteTowerAI/ohmygame) — The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key. — `★6.6k` · `TypeScript` · `Apache-2.0` · `#ai-coding` `#ai-coding-agent` `#ai-game-design`
 - [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) — The Native Rust OpenCode Client for Developers — `★2.7k` · `Rust` · `MIT` · `#agentic-coding` `#ai` `#ai-coding`
 - [HolyClaude](https://github.com/CoderLuii/HolyClaude) — AI coding workstation: Claude Code + web UI + 8 AI CLIs + headless browser + 50+ tools — `★2.7k` · `JavaScript` · `MIT` · `#ai` `#ai-coding` `#anthropic`
+- [Keenable CLI](https://github.com/keenableai/keenable-cli) — Command-line client for Keenable web search: search the web, fetch pages as markdown, manage API keys and configure the Keenable MCP server in coding agents. — `★14` · `Rust` · `MIT` · `#cli` `#web-search` `#mcp`
 - [Lamsa Agent](https://github.com/atr7a/Lamsa) — Open-source Android mobile coding workspace and AI assistant with Plan (read-only analysis) and Build (local workspace edits with checkpoints) modes, BYOK multi-model support, MCP connectors, and Arabic RTL/English UI. — `★1` · `Kotlin` · `MIT` · `#android` `#coding-agent` `#mcp`
 - [60db](https://60db.ai/) — Voice AI API for developers: streaming text to speech, speech to text with speaker labels, voice cloning and agent memory. Offers a REST API, WebSocket streaming, SDKs and an MCP server. — `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/60db-ai/mcp) · `#text-to-speech` `#speech-to-text` `#voice-api`
 - [Sofia MCP](https://github.com/badjilounes/sofia-mcp) — Hosted Streamable HTTP MCP integration for drafting and scheduling social updates from an assistant, with OAuth and a preview-only workflow for release announcements. — `★0` · `MIT` · `#mcp` `#oauth` `#release-notes`
@@ -256,4 +257,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **101** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **102** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_

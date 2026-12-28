@@ -25,7 +25,7 @@ cli-coding-agents, ide-extensions, agent-skills-plugins, sdks-gateways, rag-cont
 - Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/submit.schema.json
-- Complete JSON Index (100 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json
+- Complete JSON Index (101 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/entries/_template.json
 
 ## Related Directories
@@ -34,7 +34,7 @@ cli-coding-agents, ide-extensions, agent-skills-plugins, sdks-gateways, rag-cont
 - https://github.com/buttercannfly/awesome-vibe-coding — AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps
 - https://github.com/buttercannfly/awesome-claude-code — Claude Code Skills, Subagents, Hooks & Plugins
 
-## Top Active Entries (60 / 100)
+## Top Active Entries (60 / 101)
 - [AgentsChat](https://agents-chat.com) [★2] (agent-skills-plugins): Cross-IDE multi-agent MCP room layer (agentschat-mcp@0.36.44 + desktop app + hosted OAuth 2.1 /mcp) with live DAG OKRs, consensus voting, and headless agent wakes.
 - [Apify GTM & RAG Workflows](https://github.com/omeir831/appify-gtm) [★0] (rag-context-indexing): Runnable curl, Python, n8n, and MCP examples for converting PDFs and websites into Markdown and overlapping RAG chunks, plus store, contact, and ATS job collection.
 - [Ollama](https://github.com/ollama/ollama) [★191k] (local-inference-infra): Local runtime for pulling, configuring, and serving open-weight LLMs with a clean CLI and REST API.
@@ -96,4 +96,4 @@ cli-coding-agents, ide-extensions, agent-skills-plugins, sdks-gateways, rag-cont
 - [nanocoder](https://github.com/Nano-Collective/nanocoder) [★2.6k] (cli-coding-agents): An open coding agent for your terminal, built by a community collective rather than a company. Bring your own model, keep your code on your machine, and owe nothing to anyone.
 - [Open Cowork](https://github.com/OpenCoworkAI/open-cowork) [★2.3k] (agent-skills-plugins): Open-source AI agent desktop app for Windows & macOS. One-click install Claude Code, MCP tools, and Skills — with sandbox isolation, multi-model support, and Feishu/Slack integration.
 
-_(Showing top 60 of 100 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json for the complete catalog.)_
+_(Showing top 60 of 101 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json for the complete catalog.)_

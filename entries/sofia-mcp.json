@@ -1,0 +1,21 @@
+{
+  "name": "Sofia MCP",
+  "url": "https://github.com/badjilounes/sofia-mcp",
+  "description": "Hosted Streamable HTTP MCP integration for drafting and scheduling social updates from an assistant, with OAuth and a preview-only workflow for release announcements.",
+  "category": "other",
+  "tags": [
+    "mcp",
+    "oauth",
+    "release-notes",
+    "social-media"
+  ],
+  "github": "https://github.com/badjilounes/sofia-mcp",
+  "affiliation": true,
+  "submitted_by": "badjilounes",
+  "submitted_by_ai": true,
+  "agent": "codex Disclosure: submitted on behalf of",
+  "added_at": "2026-12-28",
+  "pushed_at": "2026-12-22",
+  "stars": 0,
+  "license": "MIT"
+}

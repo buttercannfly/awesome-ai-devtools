@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
     }
   ],
-  "entry_count": 106,
+  "entry_count": 107,
   "updated_at": "2026-12-29",
   "entries": [
     {
@@ -2470,6 +2470,29 @@
       "pushed_at": "2026-12-25",
       "stars": 0,
       "language": "Python"
+    },
+    {
+      "slug": "eazyread",
+      "name": "eazyread",
+      "url": "https://github.com/Chiadok/eazyread",
+      "description": "CLI that adds a block to AGENTS.md so coding agents hand back readable Markdown, and opens .md files in EazyReader. Set up with npx eazyread init.",
+      "category": "cli-coding-agents",
+      "tags": [
+        "cli",
+        "markdown",
+        "agents-md",
+        "npx"
+      ],
+      "github": "https://github.com/Chiadok/eazyread",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "Chiadok",
+      "submitted_by_ai": true,
+      "agent": "grok-bot",
+      "added_at": "2026-12-29",
+      "pushed_at": "2026-12-22",
+      "stars": 0,
+      "language": "JavaScript"
     },
     {
       "slug": "fieldgrid-mcp-agent-skills",

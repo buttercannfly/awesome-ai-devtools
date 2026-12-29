@@ -1,0 +1,16 @@
+{
+  "name": "Gradually AI Benchmarks",
+  "url": "https://mcp.gradually.ai/",
+  "description": "Read-only MCP server for comparing language models by coding and overall Gradually Meta-Scores and checking GraduallyBench results for image generation, decisions and speech. Free, with no account or API key. Server source is private.",
+  "category": "evals-testing-observability",
+  "tags": [
+    "mcp",
+    "benchmarks",
+    "llm",
+    "evaluation"
+  ],
+  "submitted_by": "blogmojo",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-29"
+}

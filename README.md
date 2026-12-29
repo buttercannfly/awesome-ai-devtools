@@ -1,6 +1,6 @@
 # 🛠️ Awesome AI DevTools
 
-[![Entries](https://img.shields.io/badge/verified_entries-104-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-105-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-devtools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-devtools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-devtools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`104` active · `100` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`105` active · `101` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -50,18 +50,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml))
 
+- [BulkPublish AI Toolkit](https://www.bulkpublish.com/) — Plugin, agent skills and hosted MCP server that let coding assistants schedule and publish social media posts to 15 networks, manage media and read analytics. — `★1` · `MIT` · [GitHub](https://github.com/bulkpublish/bulkpublish-ai-toolkit) · `2026-12-29` · `#mcp` `#agent-skills` `#social-media`
 - [Kylrix](https://kylrix.tech/) — Open-source local-first workspace and MCP server for persistent agent memory, shared context, and a client-side encrypted secrets vault. — ✨ `Verified` · `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `2026-12-28` · `#agents` `#memory` `#secrets`
 - [Keenable CLI](https://github.com/keenableai/keenable-cli) — Command-line client for Keenable web search: search the web, fetch pages as markdown, manage API keys and configure the Keenable MCP server in coding agents. — `★14` · `Rust` · `MIT` · `2026-12-28` · `#cli` `#web-search` `#mcp`
 - [FieldGrid MCP &amp; Agent Skills](https://fieldgrid-mcp.pages.dev/) — Key-free remote MCP server and 3 cross-agent skills providing 18 live public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky). — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/fieldgridapi/fieldgrid-mcp) · `2026-12-28` · `#mcp` `#agent-skills` `#claude-code`
 - [Sofia MCP](https://github.com/badjilounes/sofia-mcp) — Hosted Streamable HTTP MCP integration for drafting and scheduling social updates from an assistant, with OAuth and a preview-only workflow for release announcements. — `★0` · `MIT` · `2026-12-28` · `#mcp` `#oauth` `#release-notes`
 - [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) — Hosted Streamable HTTP MCP server (https://iptorch.com/mcp/open, no API key) for semantic prior-art retrieval, full-text patent reading, and family lookup across 6.2M+ US (1976+) and EP (Dec 1978+) mechanical patents. — `2026-12-27` · `#mcp` `#rag` `#search`
-- [AgentsChat](https://agents-chat.com/) — Cross-IDE multi-agent MCP room layer (agentschat-mcp@0.36.44 + desktop app + hosted OAuth 2.1 /mcp) with live DAG OKRs, consensus voting, and headless agent wakes. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `2026-12-26` · `#mcp` `#devtools` `#multi-agent`
 
 ---
 
 ## 🧭 Jump to Category
 
-[CLI & Terminal Coding Agents (66)](#cli-terminal-coding-agents) · [AI IDEs & Editor Extensions (6)](#ai-ides-editor-extensions) · [Cross-Agent Skills & Plugins (10)](#cross-agent-skills-plugins) · [LLM SDKs, Routers & Gateways (6)](#llm-sdks-routers-gateways) · [RAG, Code Indexing & Context Tools (3)](#rag-code-indexing-context-tools) · [Evals, Testing & Observability (0)](#evals-testing-observability) · [Local Inference & AI Infrastructure (4)](#local-inference-ai-infrastructure) · [Other AI DevTools (9)](#other-ai-devtools)
+[CLI & Terminal Coding Agents (66)](#cli-terminal-coding-agents) · [AI IDEs & Editor Extensions (6)](#ai-ides-editor-extensions) · [Cross-Agent Skills & Plugins (11)](#cross-agent-skills-plugins) · [LLM SDKs, Routers & Gateways (6)](#llm-sdks-routers-gateways) · [RAG, Code Indexing & Context Tools (3)](#rag-code-indexing-context-tools) · [Evals, Testing & Observability (0)](#evals-testing-observability) · [Local Inference & AI Infrastructure (4)](#local-inference-ai-infrastructure) · [Other AI DevTools (9)](#other-ai-devtools)
 
 ---
 
@@ -155,6 +155,7 @@
 - [Lanhu Mcp](https://github.com/dsphper/lanhu-mcp) — 需求分析效率提升 200%！全球首个为 AI 编程时代设计的团队协作 MCP 服务器，自动分析需求自动编写前后端代码，下载切图 — `★2.7k` · `+17 ★/7d` · `Python` · `MIT` · `#ai` `#ai-agents` `#ai-coding`
 - [Open Cowork](https://github.com/OpenCoworkAI/open-cowork) — Open-source AI agent desktop app for Windows &amp; macOS. One-click install Claude Code, MCP tools, and Skills — with sandbox isolation, multi-model support, and Feishu/Slack integration. — `★2.3k` · `+10 ★/7d` · `TypeScript` · `MIT` · `#ai-agent` `#ai-coding` `#ai-tools`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Installable clinical and nutrition SKILL.md agent skills (npx skills add healthvietnam/healthvietnam.com), zero-auth Streamable HTTP Remote MCP with 12 read-only tools, 60 WHO Asia-Pacific calculators, and 52 quizzes. — `★7` · `+1 ★/7d` · `CC-BY-4.0` · `#agent-skills` `#mcp` `#healthcare`
+- [BulkPublish AI Toolkit](https://www.bulkpublish.com/) — Plugin, agent skills and hosted MCP server that let coding assistants schedule and publish social media posts to 15 networks, manage media and read analytics. — `★1` · `MIT` · [GitHub](https://github.com/bulkpublish/bulkpublish-ai-toolkit) · `#mcp` `#agent-skills` `#social-media`
 - [Remembrance for Codex](https://remembrance.dev/docs/remembrancer#opt-plugin-codex) — DreamArk’s Codex CLI plugin finds reviewed skills in shared memory. Ask web-ui-ux-qa how to recheck Tab order after adding a field. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `#codex` `#memory` `#skills`
 - [AxiVault Web3 &amp; MCP Security Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Zero-dependency CLI, Claude Code plugin, Codex plugin, and Gemini CLI extension providing 6 keyless security auditors for EVM/EIP-7702 bytecode, MCP tool-poisoning payloads, OSV+EPSS supply-chain CVEs, and ERC-7802/MetaMorpho contracts. — `★0` · `Python` · `MIT` · `#claude-code` `#mcp` `#security`
 - [FieldGrid MCP &amp; Agent Skills](https://fieldgrid-mcp.pages.dev/) — Key-free remote MCP server and 3 cross-agent skills providing 18 live public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky). — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/fieldgridapi/fieldgrid-mcp) · `#mcp` `#agent-skills` `#claude-code`
@@ -268,4 +269,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **104** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **105** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_

@@ -1,0 +1,16 @@
+{
+  "name": "BulkPublish AI Toolkit",
+  "url": "https://www.bulkpublish.com",
+  "description": "Plugin, agent skills and hosted MCP server that let coding assistants schedule and publish social media posts to 15 networks, manage media and read analytics.",
+  "category": "agent-skills-plugins",
+  "tags": [
+    "mcp",
+    "agent-skills",
+    "social-media",
+    "scheduling"
+  ],
+  "github": "https://github.com/bulkpublish/bulkpublish-ai-toolkit",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true
+}

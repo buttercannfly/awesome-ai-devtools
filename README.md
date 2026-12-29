@@ -1,6 +1,6 @@
 # 🛠️ Awesome AI DevTools
 
-[![Entries](https://img.shields.io/badge/verified_entries-107-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-108-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-devtools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-devtools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-devtools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`107` active · `102` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`108` active · `102` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -53,15 +53,15 @@
 - [BulkPublish AI Toolkit](https://www.bulkpublish.com/) — Plugin, agent skills and hosted MCP server that let coding assistants schedule and publish social media posts to 15 networks, manage media and read analytics. — `★1` · `MIT` · [GitHub](https://github.com/bulkpublish/bulkpublish-ai-toolkit) · `2026-12-29` · `#mcp` `#agent-skills` `#social-media`
 - [eazyread](https://github.com/Chiadok/eazyread) — CLI that adds a block to AGENTS.md so coding agents hand back readable Markdown, and opens .md files in EazyReader. Set up with npx eazyread init. — `★0` · `JavaScript` · `MIT` · `2026-12-29` · `#cli` `#markdown` `#agents-md`
 - [Gradually AI Benchmarks](https://mcp.gradually.ai/) — Read-only MCP server for comparing language models by coding and overall Gradually Meta-Scores and checking GraduallyBench results for image generation, decisions and speech. Free, with no account or API key. Server source is private. — `2026-12-29` · `#mcp` `#benchmarks` `#llm`
+- [whichprogram MCP](https://www.whichprogram.com/mcp/help) — Connect a coding agent to a hosted MCP server to find affiliate programs by country and compare commissions, cookie windows and payout terms. The three tools are read-only and need no API key. — `Remote MCP` · `2026-12-29` · `#mcp` `#affiliate-marketing` `#research`
 - [Kylrix](https://kylrix.tech/) — Open-source local-first workspace and MCP server for persistent agent memory, shared context, and a client-side encrypted secrets vault. — ✨ `Verified` · `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `2026-12-28` · `#agents` `#memory` `#secrets`
 - [Keenable CLI](https://github.com/keenableai/keenable-cli) — Command-line client for Keenable web search: search the web, fetch pages as markdown, manage API keys and configure the Keenable MCP server in coding agents. — `★14` · `Rust` · `MIT` · `2026-12-28` · `#cli` `#web-search` `#mcp`
-- [FieldGrid MCP &amp; Agent Skills](https://fieldgrid-mcp.pages.dev/) — Key-free remote MCP server and 3 cross-agent skills providing 18 live public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky). — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/fieldgridapi/fieldgrid-mcp) · `2026-12-28` · `#mcp` `#agent-skills` `#claude-code`
 
 ---
 
 ## 🧭 Jump to Category
 
-[CLI & Terminal Coding Agents (67)](#cli-terminal-coding-agents) · [AI IDEs & Editor Extensions (6)](#ai-ides-editor-extensions) · [Cross-Agent Skills & Plugins (11)](#cross-agent-skills-plugins) · [LLM SDKs, Routers & Gateways (6)](#llm-sdks-routers-gateways) · [RAG, Code Indexing & Context Tools (3)](#rag-code-indexing-context-tools) · [Evals, Testing & Observability (1)](#evals-testing-observability) · [Local Inference & AI Infrastructure (4)](#local-inference-ai-infrastructure) · [Other AI DevTools (9)](#other-ai-devtools)
+[CLI & Terminal Coding Agents (67)](#cli-terminal-coding-agents) · [AI IDEs & Editor Extensions (6)](#ai-ides-editor-extensions) · [Cross-Agent Skills & Plugins (12)](#cross-agent-skills-plugins) · [LLM SDKs, Routers & Gateways (6)](#llm-sdks-routers-gateways) · [RAG, Code Indexing & Context Tools (3)](#rag-code-indexing-context-tools) · [Evals, Testing & Observability (1)](#evals-testing-observability) · [Local Inference & AI Infrastructure (4)](#local-inference-ai-infrastructure) · [Other AI DevTools (9)](#other-ai-devtools)
 
 ---
 
@@ -161,6 +161,7 @@
 - [AxiVault Web3 &amp; MCP Security Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Zero-dependency CLI, Claude Code plugin, Codex plugin, and Gemini CLI extension providing 6 keyless security auditors for EVM/EIP-7702 bytecode, MCP tool-poisoning payloads, OSV+EPSS supply-chain CVEs, and ERC-7802/MetaMorpho contracts. — `★0` · `Python` · `MIT` · `#claude-code` `#mcp` `#security`
 - [FieldGrid MCP &amp; Agent Skills](https://fieldgrid-mcp.pages.dev/) — Key-free remote MCP server and 3 cross-agent skills providing 18 live public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky). — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/fieldgridapi/fieldgrid-mcp) · `#mcp` `#agent-skills` `#claude-code`
 - [NeuLume OCR MCP](https://github.com/neulume/neulume-ocr-mcp) — Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). — `★0` · `Python` · `#ocr` `#mcp` `#agent-skills`
+- [whichprogram MCP](https://www.whichprogram.com/mcp/help) — Connect a coding agent to a hosted MCP server to find affiliate programs by country and compare commissions, cookie windows and payout terms. The three tools are read-only and need no API key. — `Remote MCP` · `#mcp` `#affiliate-marketing` `#research`
 
 ### LLM SDKs, Routers & Gateways
 
@@ -270,4 +271,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **107** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **108** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_

@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
     }
   ],
-  "entry_count": 107,
+  "entry_count": 108,
   "updated_at": "2026-12-29",
   "entries": [
     {
@@ -2676,6 +2676,23 @@
       "agent": "antigravity",
       "added_at": "2026-12-25",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "whichprogram-mcp",
+      "name": "whichprogram MCP",
+      "url": "https://www.whichprogram.com/mcp/help",
+      "description": "Connect a coding agent to a hosted MCP server to find affiliate programs by country and compare commissions, cookie windows and payout terms. The three tools are read-only and need no API key.",
+      "category": "agent-skills-plugins",
+      "tags": [
+        "mcp",
+        "affiliate-marketing",
+        "research"
+      ],
+      "affiliation": true,
+      "submitted_by": "blogmojo",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-29"
     }
   ]
 }

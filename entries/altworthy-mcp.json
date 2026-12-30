@@ -1,0 +1,21 @@
+{
+  "name": "Altworthy MCP",
+  "url": "https://github.com/robertkeus/altworthy-mcp",
+  "description": "Gemini CLI extension and MCP setup for Codex and Claude Code. Compare alternatives to Big Tech services by ownership, price and license, with dated sources. The hosted service offers ten free lookup tools without an account.",
+  "category": "agent-skills-plugins",
+  "tags": [
+    "gemini-cli",
+    "mcp",
+    "codex",
+    "claude-code",
+    "software-comparison"
+  ],
+  "github": "https://github.com/robertkeus/altworthy-mcp",
+  "affiliation": true,
+  "submitted_by": "robertkeus",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-30",
+  "pushed_at": "2026-12-30",
+  "stars": 0
+}

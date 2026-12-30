@@ -1,0 +1,15 @@
+{
+  "name": "Depot Sandboxes",
+  "url": "https://depot.dev/docs/sandboxes/overview",
+  "description": "Isolated Linux microVMs for coding agents, on x86 or Arm, with Docker inside. Controlled from a Node.js SDK. Hosted service, needs a Depot account.",
+  "category": "other",
+  "tags": [
+    "sandbox",
+    "microvm",
+    "coding-agents",
+    "sdk"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}

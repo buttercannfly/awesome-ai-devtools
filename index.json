@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
     }
   ],
-  "entry_count": 113,
+  "entry_count": 114,
   "updated_at": "2026-12-31",
   "entries": [
     {
@@ -2329,6 +2329,30 @@
       "stars_prev": 1,
       "stars_delta_7d": 1,
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "ward",
+      "name": "ward",
+      "url": "https://github.com/whereisdw/ward",
+      "description": "Read-only Rust CLI for auditing local Claude Code and OpenAI Codex session logs for secret file reads, masked key leaks, destructive commands, and external network hosts with zero telemetry.",
+      "category": "evals-testing-observability",
+      "tags": [
+        "rust",
+        "cli",
+        "security",
+        "observability",
+        "coding-agents"
+      ],
+      "github": "https://github.com/whereisdw/ward",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "whereisdw",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-31",
+      "pushed_at": "2026-12-31",
+      "stars": 2,
+      "language": "Rust"
     },
     {
       "slug": "bulkpublish-ai-toolkit",

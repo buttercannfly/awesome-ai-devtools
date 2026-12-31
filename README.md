@@ -1,6 +1,6 @@
 # 🛠️ Awesome AI DevTools
 
-[![Entries](https://img.shields.io/badge/verified_entries-113-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-114-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-devtools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-devtools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-devtools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`113` active · `104` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`114` active · `105` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -50,18 +50,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml))
 
+- [ward](https://github.com/whereisdw/ward) — Read-only Rust CLI for auditing local Claude Code and OpenAI Codex session logs for secret file reads, masked key leaks, destructive commands, and external network hosts with zero telemetry. — `★2` · `Rust` · `MIT` · `2026-12-31` · `#rust` `#cli` `#security`
 - [Claude Code Breaking Changes](https://github.com/whereisdw/claude-code-breaking-changes) — Open-source Claude Code plugin and curated JSON feed tracking breaking changes, removed flags, and changed defaults across CLI releases. — `★0` · `MIT` · `2026-12-31` · `#claude-code` `#cli` `#plugin`
 - [The Late Edition](https://lidnight.app/en/intel/) — Daily primary-source changelog, version, and rate-limit tracker for AI coding CLIs and model APIs (Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot CLI) with RSS and llms.txt. — `2026-12-31` · `#claude-code` `#codex-cli` `#gemini-cli`
 - [Zipline](https://zipline.fast/docs/mcp) — Remote MCP server (https://zipline.fast/mcp, GitHub OAuth) that gives coding agents the runs, job logs and costs of GitHub Actions jobs on Zipline's hosted Linux runners, with rerun and cancel. — `Remote MCP` · `2026-12-31` · `#mcp` `#github-actions` `#ci-cd`
 - [Altworthy MCP](https://github.com/robertkeus/altworthy-mcp) — Gemini CLI extension and MCP setup for Codex and Claude Code. Compare alternatives to Big Tech services by ownership, price and license, with dated sources. The hosted service offers ten free lookup tools without an account. — `★0` · `2026-12-30` · `#gemini-cli` `#mcp` `#codex`
 - [Depot Sandboxes](https://depot.dev/docs/sandboxes/overview) — Isolated Linux microVMs for coding agents, on x86 or Arm, with Docker inside. Controlled from a Node.js SDK. Hosted service, needs a Depot account. — `2026-12-30` · `#sandbox` `#microvm` `#coding-agents`
-- [BulkPublish AI Toolkit](https://www.bulkpublish.com/) — Plugin, agent skills and hosted MCP server that let coding assistants schedule and publish social media posts to 15 networks, manage media and read analytics. — `★1` · `MIT` · [GitHub](https://github.com/bulkpublish/bulkpublish-ai-toolkit) · `2026-12-29` · `#mcp` `#agent-skills` `#social-media`
 
 ---
 
 ## 🧭 Jump to Category
 
-[CLI & Terminal Coding Agents (68)](#cli-terminal-coding-agents) · [AI IDEs & Editor Extensions (6)](#ai-ides-editor-extensions) · [Cross-Agent Skills & Plugins (14)](#cross-agent-skills-plugins) · [LLM SDKs, Routers & Gateways (6)](#llm-sdks-routers-gateways) · [RAG, Code Indexing & Context Tools (3)](#rag-code-indexing-context-tools) · [Evals, Testing & Observability (1)](#evals-testing-observability) · [Local Inference & AI Infrastructure (4)](#local-inference-ai-infrastructure) · [Other AI DevTools (11)](#other-ai-devtools)
+[CLI & Terminal Coding Agents (68)](#cli-terminal-coding-agents) · [AI IDEs & Editor Extensions (6)](#ai-ides-editor-extensions) · [Cross-Agent Skills & Plugins (14)](#cross-agent-skills-plugins) · [LLM SDKs, Routers & Gateways (6)](#llm-sdks-routers-gateways) · [RAG, Code Indexing & Context Tools (3)](#rag-code-indexing-context-tools) · [Evals, Testing & Observability (2)](#evals-testing-observability) · [Local Inference & AI Infrastructure (4)](#local-inference-ai-infrastructure) · [Other AI DevTools (11)](#other-ai-devtools)
 
 ---
 
@@ -183,6 +183,7 @@
 
 ### Evals, Testing & Observability
 
+- [ward](https://github.com/whereisdw/ward) — Read-only Rust CLI for auditing local Claude Code and OpenAI Codex session logs for secret file reads, masked key leaks, destructive commands, and external network hosts with zero telemetry. — `★2` · `Rust` · `MIT` · `#rust` `#cli` `#security`
 - [Gradually AI Benchmarks](https://mcp.gradually.ai/) — Read-only MCP server for comparing language models by coding and overall Gradually Meta-Scores and checking GraduallyBench results for image generation, decisions and speech. Free, with no account or API key. Server source is private. — `#mcp` `#benchmarks` `#llm`
 
 ### Local Inference & AI Infrastructure
@@ -276,4 +277,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **113** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **114** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_

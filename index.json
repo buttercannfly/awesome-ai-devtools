@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
     }
   ],
-  "entry_count": 112,
+  "entry_count": 113,
   "updated_at": "2026-12-31",
   "entries": [
     {
@@ -2772,6 +2772,24 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-29"
+    },
+    {
+      "slug": "zipline",
+      "name": "Zipline",
+      "url": "https://zipline.fast/docs/mcp",
+      "description": "Remote MCP server (https://zipline.fast/mcp, GitHub OAuth) that gives coding agents the runs, job logs and costs of GitHub Actions jobs on Zipline's hosted Linux runners, with rerun and cancel.",
+      "category": "other",
+      "tags": [
+        "mcp",
+        "github-actions",
+        "ci-cd",
+        "coding-agents"
+      ],
+      "affiliation": true,
+      "submitted_by": "shmuelhizmi",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-31"
     }
   ]
 }

@@ -117,8 +117,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
     }
   ],
-  "entry_count": 110,
-  "updated_at": "2026-12-30",
+  "entry_count": 111,
+  "updated_at": "2026-12-31",
   "entries": [
     {
       "slug": "ollama",
@@ -2492,6 +2492,28 @@
       "pushed_at": "2026-12-25",
       "stars": 0,
       "language": "Python"
+    },
+    {
+      "slug": "claude-code-breaking-changes",
+      "name": "Claude Code Breaking Changes",
+      "url": "https://github.com/whereisdw/claude-code-breaking-changes",
+      "description": "Open-source Claude Code plugin and curated JSON feed tracking breaking changes, removed flags, and changed defaults across CLI releases.",
+      "category": "agent-skills-plugins",
+      "tags": [
+        "claude-code",
+        "cli",
+        "plugin",
+        "changelog",
+        "devtools"
+      ],
+      "github": "https://github.com/whereisdw/claude-code-breaking-changes",
+      "license": "MIT",
+      "submitted_by": "whereisdw",
+      "submitted_by_ai": true,
+      "agent": "gemini",
+      "added_at": "2026-12-31",
+      "pushed_at": "2026-12-30",
+      "stars": 0
     },
     {
       "slug": "eazyread",

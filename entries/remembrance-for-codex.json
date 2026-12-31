@@ -1,7 +1,7 @@
 {
   "name": "Remembrance for Codex",
   "url": "https://remembrance.dev/docs/remembrancer#opt-plugin-codex",
-  "description": "DreamArk’s Codex CLI plugin finds reviewed skills in shared memory. Ask web-ui-ux-qa how to recheck Tab order after adding a field. By default it sends prompt text for likely tasks to the hosted registry. REMEMBRANCE_AUTO_QUERY=0 disables automatic lookup.",
+  "description": "DreamArk’s Codex CLI plugin finds reviewed skills in shared memory, like web-ui-ux-qa for Tab order. By default it sends prompt text for likely tasks to the hosted registry. To stop this: npx --yes @remembrance-ai/mcp-server configure --codex-auto-query off",
   "category": "agent-skills-plugins",
   "tags": [
     "codex",
@@ -14,10 +14,10 @@
   "affiliation": true,
   "submitted_by": "dimaPaperClip",
   "submitted_by_ai": true,
-  "added_at": "2026-12-26",
-  "pushed_at": "2026-12-27",
+  "added_at": "2026-12-31",
+  "checked_at": "2026-12-28",
+  "pushed_at": "2026-12-31",
   "stars": 1,
   "language": "JavaScript",
-  "license": "Apache-2.0",
-  "checked_at": "2026-12-28"
+  "license": "Apache-2.0"
 }

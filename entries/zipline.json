@@ -1,0 +1,15 @@
+{
+  "name": "Zipline",
+  "url": "https://zipline.fast/docs/mcp",
+  "description": "Remote MCP server (https://zipline.fast/mcp, GitHub OAuth) that gives coding agents the runs, job logs and costs of GitHub Actions jobs on Zipline's hosted Linux runners, with rerun and cancel.",
+  "category": "other",
+  "tags": [
+    "mcp",
+    "github-actions",
+    "ci-cd",
+    "coding-agents"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}

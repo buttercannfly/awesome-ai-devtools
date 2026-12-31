@@ -1,6 +1,6 @@
 # 🛠️ Awesome AI DevTools
 
-[![Entries](https://img.shields.io/badge/verified_entries-115-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-116-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-devtools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-devtools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-devtools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`115` active · `106` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`116` active · `106` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -54,14 +54,14 @@
 - [Remembrance for Codex](https://remembrance.dev/docs/remembrancer#opt-plugin-codex) — DreamArk’s Codex CLI plugin finds reviewed skills in shared memory, like web-ui-ux-qa for Tab order. By default it sends prompt text for likely tasks to the hosted registry. To stop this: npx --yes @remembrance-ai/mcp-server configure --codex-auto-query off — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `2026-12-31` · `#codex` `#memory` `#skills`
 - [Claude Code Breaking Changes](https://github.com/whereisdw/claude-code-breaking-changes) — Open-source Claude Code plugin and curated JSON feed tracking breaking changes, removed flags, and changed defaults across CLI releases. — `★0` · `MIT` · `2026-12-31` · `#claude-code` `#cli` `#plugin`
 - [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) — Instruments Python AI applications and retrieves runtime measurements through the NeoMundi API. — `★0` · `Python` · `Apache-2.0` · `2026-12-31` · `#sdk` `#observability`
+- [ChronoVM](https://chronovm.com/) — Bare-metal AMD Zen 5 Linux 6.12 KVM microVM sandboxes for parallel AI agent swarms with live memory+disk Merkle forks, 3-way workspace merge, live 32-vCPU scaling, $0/hr idle freeze, Python/TS SDKs, and hosted MCP. — `2026-12-31` · `#sandbox` `#microvm` `#ai-agents`
 - [The Late Edition](https://lidnight.app/en/intel/) — Daily primary-source changelog, version, and rate-limit tracker for AI coding CLIs and model APIs (Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot CLI) with RSS and llms.txt. — `2026-12-31` · `#claude-code` `#codex-cli` `#gemini-cli`
-- [Zipline](https://zipline.fast/docs/mcp) — Remote MCP server (https://zipline.fast/mcp, GitHub OAuth) that gives coding agents the runs, job logs and costs of GitHub Actions jobs on Zipline's hosted Linux runners, with rerun and cancel. — `Remote MCP` · `2026-12-31` · `#mcp` `#github-actions` `#ci-cd`
 
 ---
 
 ## 🧭 Jump to Category
 
-[CLI & Terminal Coding Agents (68)](#cli-terminal-coding-agents) · [AI IDEs & Editor Extensions (6)](#ai-ides-editor-extensions) · [Cross-Agent Skills & Plugins (14)](#cross-agent-skills-plugins) · [LLM SDKs, Routers & Gateways (6)](#llm-sdks-routers-gateways) · [RAG, Code Indexing & Context Tools (3)](#rag-code-indexing-context-tools) · [Evals, Testing & Observability (3)](#evals-testing-observability) · [Local Inference & AI Infrastructure (4)](#local-inference-ai-infrastructure) · [Other AI DevTools (11)](#other-ai-devtools)
+[CLI & Terminal Coding Agents (68)](#cli-terminal-coding-agents) · [AI IDEs & Editor Extensions (6)](#ai-ides-editor-extensions) · [Cross-Agent Skills & Plugins (14)](#cross-agent-skills-plugins) · [LLM SDKs, Routers & Gateways (6)](#llm-sdks-routers-gateways) · [RAG, Code Indexing & Context Tools (3)](#rag-code-indexing-context-tools) · [Evals, Testing & Observability (3)](#evals-testing-observability) · [Local Inference & AI Infrastructure (4)](#local-inference-ai-infrastructure) · [Other AI DevTools (12)](#other-ai-devtools)
 
 ---
 
@@ -204,6 +204,7 @@
 - [Lamsa Agent](https://github.com/atr7a/Lamsa) — Open-source Android mobile coding workspace and AI assistant with Plan (read-only analysis) and Build (local workspace edits with checkpoints) modes, BYOK multi-model support, MCP connectors, and Arabic RTL/English UI. — `★2` · `+1 ★/7d` · `Kotlin` · `MIT` · `#android` `#coding-agent` `#mcp`
 - [60db](https://60db.ai/) — Voice AI API for developers: streaming text to speech, speech to text with speaker labels, voice cloning and agent memory. Offers a REST API, WebSocket streaming, SDKs and an MCP server. — `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/60db-ai/mcp) · `#text-to-speech` `#speech-to-text` `#voice-api`
 - [Sofia MCP](https://github.com/badjilounes/sofia-mcp) — Hosted Streamable HTTP MCP integration for drafting and scheduling social updates from an assistant, with OAuth and a preview-only workflow for release announcements. — `★0` · `MIT` · `#mcp` `#oauth` `#release-notes`
+- [ChronoVM](https://chronovm.com/) — Bare-metal AMD Zen 5 Linux 6.12 KVM microVM sandboxes for parallel AI agent swarms with live memory+disk Merkle forks, 3-way workspace merge, live 32-vCPU scaling, $0/hr idle freeze, Python/TS SDKs, and hosted MCP. — `#sandbox` `#microvm` `#ai-agents`
 - [Depot Sandboxes](https://depot.dev/docs/sandboxes/overview) — Isolated Linux microVMs for coding agents, on x86 or Arm, with Docker inside. Controlled from a Node.js SDK. Hosted service, needs a Depot account. — `#sandbox` `#microvm` `#coding-agents`
 - [WebMCPly Free WebMCP Tools](https://webmcply.com/tools) — Suite of 15 free browser tools for WebMCP schema validation, HTML form conversion, compatibility checks, security review, schema diff, and starter code generation. — `#webmcp` `#devtools` `#validation`
 - [Zipline](https://zipline.fast/docs/mcp) — Remote MCP server (https://zipline.fast/mcp, GitHub OAuth) that gives coding agents the runs, job logs and costs of GitHub Actions jobs on Zipline's hosted Linux runners, with rerun and cancel. — `Remote MCP` · `#mcp` `#github-actions` `#ci-cd`
@@ -278,4 +279,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **115** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **116** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_

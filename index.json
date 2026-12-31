@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
     }
   ],
-  "entry_count": 115,
+  "entry_count": 116,
   "updated_at": "2026-12-31",
   "entries": [
     {
@@ -2672,6 +2672,24 @@
       "pushed_at": "2026-12-22",
       "stars": 0,
       "license": "MIT"
+    },
+    {
+      "slug": "chronovm",
+      "name": "ChronoVM",
+      "url": "https://chronovm.com",
+      "description": "Bare-metal AMD Zen 5 Linux 6.12 KVM microVM sandboxes for parallel AI agent swarms with live memory+disk Merkle forks, 3-way workspace merge, live 32-vCPU scaling, $0/hr idle freeze, Python/TS SDKs, and hosted MCP.",
+      "category": "other",
+      "tags": [
+        "sandbox",
+        "microvm",
+        "ai-agents",
+        "mcp",
+        "sdk"
+      ],
+      "affiliation": true,
+      "submitted_by": "apenugon",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-31"
     },
     {
       "slug": "depot-sandboxes",
